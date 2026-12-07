@@ -34,7 +34,8 @@ dépend et d'un discriminant local.
 ```mermaid
 classDiagram
     class Commande {
-        <<id>> numero
+        <<id>>
+        numero
         dateCommande
     }
     class LigneDeCommande {

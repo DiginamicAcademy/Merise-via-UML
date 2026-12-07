@@ -135,11 +135,27 @@ Modèle conceptuel :
 
 ```mermaid
 classDiagram
-    class Apprenant { numero nom prenom }
-    class Session { reference dateDebut }
-    class Cours { code intitule }
-    class Formateur { matricule nom }
-    class Inscription { dateInscription montantRegle }
+    class Apprenant {
+        numero
+        nom
+        prenom
+    }
+    class Session {
+        reference
+        dateDebut
+    }
+    class Cours {
+        code
+        intitule
+    }
+    class Formateur {
+        matricule
+        nom
+    }
+    class Inscription {
+        dateInscription
+        montantRegle
+    }
     Apprenant "1" -- "0..*" Inscription : passer
     Session "1" -- "0..*" Inscription : concerner
     Cours "1" -- "0..*" Session : structurer

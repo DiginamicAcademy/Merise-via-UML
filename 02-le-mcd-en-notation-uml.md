@@ -26,7 +26,8 @@ deux premiers — les opérations appartiennent au code.
 ```mermaid
 classDiagram
     class Apprenant {
-        <<id>> numero
+        <<id>>
+        numero
         nom
         prenom
         dateNaissance
@@ -57,10 +58,10 @@ classDiagram
         prenom
     }
     class Session {
-        <<id>> reference
+        <<id>>
+        reference
         dateDebut
     }
-    Apprenant : numero est l'identifiant
 ```
 
 Le choix de l'identifiant est une **décision métier**, pas une décision
@@ -161,7 +162,7 @@ classDiagram
         montantRegle
     }
     Apprenant "0..*" -- "1..*" Session : inscrire
-    Inscription .. Apprenant : "concerne"
+    Inscription .. Apprenant : concerne
 ```
 
 La même chose peut s'écrire en transformant l'association en classe à part
