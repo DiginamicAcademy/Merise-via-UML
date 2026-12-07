@@ -5,53 +5,45 @@
   </picture>
 </p>
 
-# Template de cours public
+# Merise via UML
 
-Ce dépôt est le modèle des cours Diginamic. On n'y rédige pas de cours : on
-s'en sert pour créer le dépôt de chaque cours, qui hérite de tout l'outillage :
+Ce cours présente la démarche Merise en s'appuyant sur la notation UML : mêmes
+concepts — entités, associations, cardinalités — décrits avec les classes et les
+multiplicités que les projets emploient aujourd'hui. Une journée pour apprendre
+à lire un modèle de données, à en écrire un, et à le traduire en schéma
+relationnel.
 
-- le **support de cours** en PDF, assemblé à partir du Readme et des chapitres ;
-- les **diapositives**, en PDF et PPTX, sur fond sombre et sur fond clair ;
-- une **release** GitHub par version, qui porte ces documents ;
-- la **partie pédagogique** du cours : un dépôt privé `<cours>-Peda`, où sont
-  produits la déclaration RNCP et le syllabus.
+## Objectifs pédagogiques
 
-Les fichiers du template servent à la fois de documentation et d'exemple : ce
-Readme montre comment ouvrir un cours, les chapitres comment les écrire.
+À la fin de la journée, vous êtes capable de :
 
-## 1. Créer le dépôt d'un cours
+- situer les trois niveaux d'un modèle — conceptuel, logique, physique — et dire
+  ce que chacun décide ;
+- construire un modèle conceptuel de données en notation UML : classes,
+  attributs, identifiants, associations, rôles, multiplicités ;
+- vérifier la justesse d'un modèle : dépendance d'identification, contraintes
+  d'exclusion et de totalité, erreurs de lecture fréquentes ;
+- normaliser un schéma jusqu'à la troisième forme normale, et savoir quand s'en
+  écarter délibérément ;
+- transformer un modèle conceptuel en modèle relationnel : tables, clés
+  primaires et étrangères, tables de jointure, intégrité référentielle.
 
-1. **Créer le dépôt** : sur GitHub, *Use this template* → *Create a new
-   repository*, propriétaire `DiginamicAcademy`, nom du cours sans espace ni
-   accent (`Angular-22`), visibilité *Public*.
-2. **Déclarer le cours** dans `config.yaml` : ce qu'il vise (`course`) et qui
-   le signe (`credits`).
-3. **Faire place nette** : réécrire ce Readme, remplacer les chapitres `00-` à
-   `05-` et `slides.md` par ceux du cours.
-4. **Rédiger**, en poussant au fil de l'eau.
-5. **Publier une version** : `git tag v1.0 && git push origin v1.0`.
+## Le parcours
 
-Chaque étape est détaillée au [chapitre 00](00-Creer-un-depot-de-cours.md).
-
-## 2. Comment rédiger le cours ?
-
-### 2.1 Parties conseillées
-
-Commencer par une section "Objectifs pédagogiques" rappelant / dévoilant les objectifs du cours.
-
-Continuer avec un phasage : quelles sont les étapes du cours ?
-
-## 3. Le parcours
-
-Chaque étape est un fichier. On les suit **dans l'ordre** : chacune s'appuie sur la base laissée par la précédente.
+Chaque étape est un fichier. On les suit **dans l'ordre** : chacune s'appuie sur
+le modèle laissé par la précédente.
 
 | # | Étape | Durée | Ce qu'on y fait |
 |---|---|---|---|
-| [00](00-Creer-un-depot-de-cours.md) | Créer le dépôt d'un cours | 15 min | le bouton *Use this template*, ce qu'on garde et ce qu'on remplace, la première version |
-| [01](01-Exemple%20de%20cours%20en%20un%20seul%20fichier.md) | Un cours en un seul fichier | 20 min | la structure type d'un chapitre : objectifs, schémas Mermaid, images, code, parties escamotables |
-| [02](02-Exemple%20de%20cours%20en%20multi-fichier.md) | Organiser un cours en plusieurs fichiers | 20 min | nommage et ordre des chapitres, intercalaires, liens entre fichiers, pièges de génération |
-| [03](03-Slides.md) | Faire les diapositives avec Marp | 20 min | en-tête du diaporama, séparation des diapositives, images, duo sombre / clair, prévisualisation |
-| [04](04-Auteurs-et-contributeurs.md) | Créditer l'auteur et les contributeurs | 10 min | la section `credits` de `config.yaml`, la liste tirée de l'historique git, la section « Crédits » |
-| [05](05-Partie-pedagogique.md) | Déclarer le cours et sa partie pédagogique | 15 min | la section `course` de `config.yaml`, sa vérification, le dépôt privé `-Peda` créé et régénéré à chaque version |
+| [01](01-du-besoin-au-modele.md) | Du besoin au modèle | 45 min | le cycle Merise et ses trois niveaux, ce qu'UML apporte comme notation, et ce qu'un modèle doit prouver |
+| [02](02-le-mcd-en-notation-uml.md) | Le modèle conceptuel en notation UML | 1 h 30 | classes, attributs et identifiants, associations et rôles, multiplicités, associations porteuses |
+| [03](03-lire-et-ecrire-un-mcd-juste.md) | Lire et écrire un modèle juste | 1 h 15 | dépendance d'identification, contraintes d'exclusion et de totalité, les erreurs de lecture qui coûtent cher |
+| [04](04-normaliser.md) | Normaliser un schéma | 45 min | dépendances fonctionnelles, première à troisième forme normale, et le prix d'une dénormalisation |
+| [05](05-du-mcd-au-mld.md) | Du conceptuel au relationnel | 1 h 15 | règles de transformation, clés primaires et étrangères, tables de jointure, intégrité référentielle |
+| [06](06-atelier-de-conception.md) | Atelier de conception | 1 h 30 | un cas complet, du besoin exprimé au schéma relationnel, avec les vérifications qui vont avec |
 
-Ce tableau est le sommaire du cours : il tient lieu de plan et donne au lecteur une idée du temps à prévoir. Les liens pointent vers les fichiers du dépôt ; à la génération du support, ils deviennent des liens internes vers le chapitre correspondant.
+## Annexes
+
+| # | Annexe | Ce qu'on y trouve |
+|---|---|---|
+| [A](A-memo-des-notations.md) | Mémo des notations | la correspondance terme à terme entre le vocabulaire Merise et celui d'UML, à garder sous la main |
