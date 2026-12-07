@@ -1,3 +1,5 @@
+[← Chapitre précédent](02-le-mcd-en-notation-uml.md) · [Sommaire](Readme.md) · [Chapitre suivant →](04-normaliser.md)
+
 # Lire et écrire un modèle juste
 
 Un modèle qui « tient debout » n'est pas encore un modèle juste. Il reste à
@@ -198,3 +200,7 @@ chacun, accompagnés du besoin dont ils prétendent être le modèle.
   **et** une liste de questions ouvertes.
 - Une erreur se corrige, un choix s'argumente, une zone d'ombre se pose au
   client.
+
+---
+
+[← Chapitre précédent](02-le-mcd-en-notation-uml.md) · [Sommaire](Readme.md) · [Chapitre suivant →](04-normaliser.md)

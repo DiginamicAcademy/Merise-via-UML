@@ -1,3 +1,5 @@
+[← Chapitre précédent](04-normaliser.md) · [Sommaire](Readme.md) · [Chapitre suivant →](06-atelier-de-conception.md)
+
 # Du conceptuel au relationnel
 
 Le modèle conceptuel dit ce que le métier veut dire ; le modèle relationnel dit
@@ -209,3 +211,7 @@ points en évaluation : c'est un contrôle mécanique, et il attrape les oublis.
 - La généralisation demande un arbitrage, pas une règle unique.
 - Ce que le schéma ne peut pas garantir doit être écrit noir sur blanc dans le
   dossier de conception, avec l'endroit où c'est vérifié.
+
+---
+
+[← Chapitre précédent](04-normaliser.md) · [Sommaire](Readme.md) · [Chapitre suivant →](06-atelier-de-conception.md)

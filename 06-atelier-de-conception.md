@@ -1,3 +1,5 @@
+[← Chapitre précédent](05-du-mcd-au-mld.md) · [Sommaire](Readme.md) · [Chapitre suivant →](A-memo-des-notations.md)
+
 # Atelier de conception
 
 Une journée sur la modélisation ne s'évalue pas sur ce qu'on a retenu, mais sur
@@ -153,3 +155,7 @@ les cache ne l'est pas.
   « par couple » se retrouve dans la bonne table.
 - Une conception se relit à deux avant d'être remise — et la grille de contrôle
   de l'étape 3 s'applique telle quelle.
+
+---
+
+[← Chapitre précédent](05-du-mcd-au-mld.md) · [Sommaire](Readme.md) · [Chapitre suivant →](A-memo-des-notations.md)

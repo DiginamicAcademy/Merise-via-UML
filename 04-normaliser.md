@@ -1,3 +1,5 @@
+[← Chapitre précédent](03-lire-et-ecrire-un-mcd-juste.md) · [Sommaire](Readme.md) · [Chapitre suivant →](05-du-mcd-au-mld.md)
+
 # Normaliser un schéma
 
 Un modèle conceptuel bien fait est presque toujours normalisé : les formes
@@ -192,3 +194,7 @@ au tableau et discutées.
   normalisation est un contrôle, pas une étape.
 - Une dénormalisation se justifie par une mesure et se documente ; sinon, c'est
   une dette.
+
+---
+
+[← Chapitre précédent](03-lire-et-ecrire-un-mcd-juste.md) · [Sommaire](Readme.md) · [Chapitre suivant →](05-du-mcd-au-mld.md)

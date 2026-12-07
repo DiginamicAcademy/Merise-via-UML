@@ -1,3 +1,5 @@
+[← Chapitre précédent](01-du-besoin-au-modele.md) · [Sommaire](Readme.md) · [Chapitre suivant →](03-lire-et-ecrire-un-mcd-juste.md)
+
 # Le modèle conceptuel en notation UML
 
 C'est l'étape centrale du cours. On y apprend à écrire un modèle conceptuel avec
@@ -252,3 +254,7 @@ servent de point de départ à l'étape suivante.
 - Une information qui existe « par couple » appartient à l'association, pas aux
   classes.
 - Les clés étrangères et les types techniques n'entrent pas dans le conceptuel.
+
+---
+
+[← Chapitre précédent](01-du-besoin-au-modele.md) · [Sommaire](Readme.md) · [Chapitre suivant →](03-lire-et-ecrire-un-mcd-juste.md)

@@ -1,3 +1,5 @@
+[← Chapitre précédent](06-atelier-de-conception.md) · [Sommaire](Readme.md)
+
 # Mémo des notations
 
 Une page à garder sous la main : le vocabulaire des deux notations, les règles de
@@ -86,3 +88,7 @@ Clés étrangères, tables de jointure, types techniques (`VARCHAR`, `INT`,
 `datetime`), colonnes calculées (âge, total), et noms de tables préfixés. Toutes
 ces décisions appartiennent au niveau logique ou physique — et se prennent
 **après** la validation du conceptuel avec le métier.
+
+---
+
+[← Chapitre précédent](06-atelier-de-conception.md) · [Sommaire](Readme.md)

@@ -1,3 +1,5 @@
+[Sommaire](Readme.md) · [Chapitre suivant →](02-le-mcd-en-notation-uml.md)
+
 # Du besoin au modèle
 
 Une application mal conçue se reconnaît rarement à son code : elle se reconnaît à
@@ -199,3 +201,7 @@ décision a été prise explicitement, avec la personne qui porte le besoin.
 - Un modèle se valide en le lisant à voix haute, avec le métier.
 - Un premier modèle imparfait, discuté, vaut mieux qu'un modèle parfait jamais
   montré.
+
+---
+
+[Sommaire](Readme.md) · [Chapitre suivant →](02-le-mcd-en-notation-uml.md)
